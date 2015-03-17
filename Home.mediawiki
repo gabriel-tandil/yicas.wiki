@@ -1,11 +1,9 @@
-<center>'''Procesamiento Digital'''</center>
+'''Procesamiento Digital de Imágenes I'''
 
-<center>'''de Imágenes I'''</center>
-
-<center>'''Proyecto Tejidos de Yicas'''</center>
+'''Proyecto Tejidos de Yicas'''
 
 
-<center>Informe sobre los problemas encontrados y como se solucionaron en cada etapa del Procesamiento Digital de Imágenes</center>
+Informe sobre los problemas encontrados y como se solucionaron en cada etapa del Procesamiento Digital de Imágenes
 
 
 <center>[[Image:]]</center>
